@@ -10,4 +10,7 @@ Rails.application.routes.draw do
 
   get "/computers" => "computers#index"
   get "/computers/:id" => "computers#show"
+  post "/computers" => "computers#create"
+  put "/computers/:id" => "computers#update"
+  delete "/computers/:id" => "computers#destroy"
 end
